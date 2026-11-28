@@ -1,8 +1,8 @@
 {
- "erzeugt": "2026-11-28T16:35:54Z",
- "letzter_scan": "2026-11-28T16:35:54Z",
- "spiele_geprueft": 251,
- "credits": 210,
+ "erzeugt": "2026-11-28T22:00:30Z",
+ "letzter_scan": "2026-11-28T22:00:30Z",
+ "spiele_geprueft": 69,
+ "credits": 194,
  "einstellungen": {
   "bankroll": 500,
   "kelly_anteil": 0.25,
@@ -11,93 +11,89 @@
  },
  "gescannt": [
   {
-   "name": "NCAAB",
-   "gruppe": "Basketball",
-   "spiele": 63
-  },
-  {
-   "name": "NCAAF",
-   "gruppe": "American Football",
-   "spiele": 53
-  },
-  {
-   "name": "MMA",
-   "gruppe": "MMA",
-   "spiele": 19
-  },
-  {
-   "name": "NHL",
-   "gruppe": "Eishockey",
-   "spiele": 15
-  },
-  {
-   "name": "AHL",
-   "gruppe": "Eishockey",
-   "spiele": 17
-  },
-  {
-   "name": "Boxing",
-   "gruppe": "Boxen",
-   "spiele": 12
-  },
-  {
-   "name": "Coupe de France",
+   "name": "J League",
    "gruppe": "Fußball",
-   "spiele": 9
-  },
-  {
-   "name": "NCAAF FCS",
-   "gruppe": "American Football",
-   "spiele": 8
-  },
-  {
-   "name": "MLS",
-   "gruppe": "Fußball",
-   "spiele": 6
-  },
-  {
-   "name": "WNCAAB",
-   "gruppe": "Basketball",
-   "spiele": 6
-  },
-  {
-   "name": "NBA",
-   "gruppe": "Basketball",
    "spiele": 5
   },
   {
-   "name": "Ligue 1 - France",
+   "name": "Primera División - Argentina",
+   "gruppe": "Fußball",
+   "spiele": 4
+  },
+  {
+   "name": "Liga MX",
+   "gruppe": "Fußball",
+   "spiele": 4
+  },
+  {
+   "name": "K League 1",
+   "gruppe": "Fußball",
+   "spiele": 2
+  },
+  {
+   "name": "Brazil Série B",
+   "gruppe": "Fußball",
+   "spiele": 1
+  },
+  {
+   "name": "Primera División - Chile",
    "gruppe": "Fußball",
    "spiele": 7
   },
   {
-   "name": "SHL",
-   "gruppe": "Eishockey",
+   "name": "Brazil Série A",
+   "gruppe": "Fußball",
+   "spiele": 7
+  },
+  {
+   "name": "Premier League - Russia",
+   "gruppe": "Fußball",
+   "spiele": 5
+  },
+  {
+   "name": "International Twenty20",
+   "gruppe": "Cricket",
+   "spiele": 1
+  },
+  {
+   "name": "Bundesliga",
+   "gruppe": "Fußball",
    "spiele": 3
   },
   {
-   "name": "Swiss Superleague",
-   "gruppe": "Fußball",
-   "spiele": 6
-  },
-  {
-   "name": "Belgium First Div",
+   "name": "Premier League",
    "gruppe": "Fußball",
    "spiele": 7
   },
   {
-   "name": "La Liga",
-   "gruppe": "Fußball",
-   "spiele": 7
-  },
-  {
-   "name": "Serie A",
+   "name": "Allsvenskan - Sweden",
    "gruppe": "Fußball",
    "spiele": 8
+  },
+  {
+   "name": "Dutch Eredivisie",
+   "gruppe": "Fußball",
+   "spiele": 5
+  },
+  {
+   "name": "Super League - Greece",
+   "gruppe": "Fußball",
+   "spiele": 4
+  },
+  {
+   "name": "Primeira Liga - Portugal",
+   "gruppe": "Fußball",
+   "spiele": 4
+  },
+  {
+   "name": "Liiga",
+   "gruppe": "Eishockey",
+   "spiele": 2
   }
  ],
- "ausgelassen": 32,
- "tipps": [
+ "ausgelassen": 30,
+ "tipps": [],
+ "verlauf": [
   {
    "id": 6,
    "liga": "Coupe de France",
@@ -126,9 +122,7 @@
     "sicherheit": "mittel",
     "hauptquelle": "pinnacle"
    }
-  }
- ],
- "verlauf": [
+  },
   {
    "id": 5,
    "liga": "Basketball Euroleague",
