@@ -1,8 +1,8 @@
 {
- "erzeugt": "2026-11-29T16:41:32Z",
- "letzter_scan": "2026-11-29T16:41:32Z",
- "spiele_geprueft": 132,
- "credits": 173,
+ "erzeugt": "2026-11-29T22:00:38Z",
+ "letzter_scan": "2026-11-29T22:00:38Z",
+ "spiele_geprueft": 107,
+ "credits": 154,
  "einstellungen": {
   "bankroll": 500,
   "kelly_anteil": 0.25,
@@ -11,39 +11,79 @@
  },
  "gescannt": [
   {
-   "name": "NCAAB",
-   "gruppe": "Basketball",
-   "spiele": 45
+   "name": "Coppa Italia",
+   "gruppe": "Fußball",
+   "spiele": 2
   },
   {
-   "name": "WNCAAB",
-   "gruppe": "Basketball",
-   "spiele": 11
+   "name": "DFB-Pokal",
+   "gruppe": "Fußball",
+   "spiele": 8
+  },
+  {
+   "name": "One Day Internationals",
+   "gruppe": "Cricket",
+   "spiele": 1
+  },
+  {
+   "name": "Copa del Rey",
+   "gruppe": "Fußball",
+   "spiele": 18
+  },
+  {
+   "name": "League 2",
+   "gruppe": "Fußball",
+   "spiele": 12
+  },
+  {
+   "name": "League 1",
+   "gruppe": "Fußball",
+   "spiele": 12
+  },
+  {
+   "name": "Turkey Super League",
+   "gruppe": "Fußball",
+   "spiele": 2
+  },
+  {
+   "name": "Denmark Superliga",
+   "gruppe": "Fußball",
+   "spiele": 1
+  },
+  {
+   "name": "Premier League",
+   "gruppe": "Fußball",
+   "spiele": 9
+  },
+  {
+   "name": "Premier League - Russia",
+   "gruppe": "Fußball",
+   "spiele": 1
+  },
+  {
+   "name": "Liiga",
+   "gruppe": "Eishockey",
+   "spiele": 7
   },
   {
    "name": "NFL",
    "gruppe": "American Football",
-   "spiele": 11
+   "spiele": 2
   },
   {
    "name": "NBA",
    "gruppe": "Basketball",
-   "spiele": 10
+   "spiele": 7
   },
   {
-   "name": "AHL",
-   "gruppe": "Eishockey",
-   "spiele": 9
+   "name": "NCAAB",
+   "gruppe": "Basketball",
+   "spiele": 15
   },
   {
-   "name": "Brazil Série A",
-   "gruppe": "Fußball",
-   "spiele": 6
-  },
-  {
-   "name": "Primera División - Chile",
-   "gruppe": "Fußball",
-   "spiele": 6
+   "name": "WNCAAB",
+   "gruppe": "Basketball",
+   "spiele": 3
   },
   {
    "name": "La Liga",
@@ -53,71 +93,106 @@
   {
    "name": "Serie A",
    "gruppe": "Fußball",
-   "spiele": 4
+   "spiele": 2
+  },
+  {
+   "name": "Brazil Série A",
+   "gruppe": "Fußball",
+   "spiele": 1
   },
   {
    "name": "La Liga 2 - Spain",
    "gruppe": "Fußball",
-   "spiele": 3
-  },
-  {
-   "name": "Handball-Bundesliga",
-   "gruppe": "Handball",
-   "spiele": 3
-  },
-  {
-   "name": "NHL",
-   "gruppe": "Eishockey",
-   "spiele": 2
-  },
-  {
-   "name": "Belgium First Div",
-   "gruppe": "Fußball",
-   "spiele": 2
-  },
-  {
-   "name": "Liga MX",
-   "gruppe": "Fußball",
-   "spiele": 2
-  },
-  {
-   "name": "Primera División - Argentina",
-   "gruppe": "Fußball",
-   "spiele": 2
-  },
-  {
-   "name": "Primeira Liga - Portugal",
-   "gruppe": "Fußball",
-   "spiele": 4
-  },
-  {
-   "name": "Super League - Greece",
-   "gruppe": "Fußball",
-   "spiele": 2
-  },
-  {
-   "name": "Eliteserien - Norway",
-   "gruppe": "Fußball",
-   "spiele": 2
-  },
-  {
-   "name": "Serie B - Italy",
-   "gruppe": "Fußball",
-   "spiele": 2
-  },
-  {
-   "name": "Ekstraklasa - Poland",
-   "gruppe": "Fußball",
-   "spiele": 2
-  },
-  {
-   "name": "Test Matches",
-   "gruppe": "Cricket",
    "spiele": 1
   }
  ],
- "ausgelassen": 9,
- "tipps": [],
+ "ausgelassen": 10,
+ "tipps": [
+  {
+   "id": 9,
+   "liga": "Copa del Rey",
+   "gruppe": "Fußball",
+   "anstoss": "2026-12-01T18:30:00Z",
+   "heim": "SD Huesca",
+   "gast": "Girona",
+   "tipp": "Unentschieden",
+   "buchmacher": "Winamax",
+   "quote": 3.9,
+   "prob": 0.2636,
+   "edge": 0.0279,
+   "einsatz": 1.2,
+   "status": "offen",
+   "gewinn": null,
+   "akt_quote": 3.9,
+   "akt_edge": 0.0279,
+   "akt_zeit": "2026-11-29T22:00:38Z",
+   "clv": 0.0279,
+   "prob_jetzt": 0.2636,
+   "analyse": {
+    "anzahl_buecher": 3,
+    "pinnacle": 0.2636,
+    "markt": 0.2552,
+    "sicherheit": "niedrig",
+    "hauptquelle": "pinnacle"
+   }
+  },
+  {
+   "id": 7,
+   "liga": "Copa del Rey",
+   "gruppe": "Fußball",
+   "anstoss": "2026-12-02T18:00:00Z",
+   "heim": "Club Portugalete",
+   "gast": "Deportivo La Coruña",
+   "tipp": "Unentschieden",
+   "buchmacher": "Winamax",
+   "quote": 5.9,
+   "prob": 0.1866,
+   "edge": 0.1009,
+   "einsatz": 2.57,
+   "status": "offen",
+   "gewinn": null,
+   "akt_quote": 5.9,
+   "akt_edge": 0.1009,
+   "akt_zeit": "2026-11-29T22:00:38Z",
+   "clv": 0.1009,
+   "prob_jetzt": 0.1866,
+   "analyse": {
+    "anzahl_buecher": 3,
+    "pinnacle": 0.1866,
+    "markt": 0.1833,
+    "sicherheit": "mittel",
+    "hauptquelle": "pinnacle"
+   }
+  },
+  {
+   "id": 8,
+   "liga": "Copa del Rey",
+   "gruppe": "Fußball",
+   "anstoss": "2026-12-02T19:00:00Z",
+   "heim": "CD Mirandés",
+   "gast": "Leganés",
+   "tipp": "Sieg CD Mirandés",
+   "buchmacher": "Winamax",
+   "quote": 3.15,
+   "prob": 0.3317,
+   "edge": 0.0448,
+   "einsatz": 2.6,
+   "status": "offen",
+   "gewinn": null,
+   "akt_quote": 3.15,
+   "akt_edge": 0.0448,
+   "akt_zeit": "2026-11-29T22:00:38Z",
+   "clv": 0.0448,
+   "prob_jetzt": 0.3317,
+   "analyse": {
+    "anzahl_buecher": 3,
+    "pinnacle": 0.3317,
+    "markt": 0.325,
+    "sicherheit": "mittel",
+    "hauptquelle": "pinnacle"
+   }
+  }
+ ],
  "verlauf": [
   {
    "id": 6,
@@ -295,17 +370,17 @@
   }
  ],
  "bilanz": {
-  "gesamt": 6,
+  "gesamt": 9,
   "abgerechnet": 0,
-  "offen": 2,
+  "offen": 5,
   "treffer": 0,
   "erwartet": 0,
   "einsatz": 0,
   "gewinn": 0,
   "roi": null,
   "gewinn_flach": 0,
-  "clv": -0.0009,
-  "clv_anzahl": 6
+  "clv": 0.0187,
+  "clv_anzahl": 9
  },
  "kurve": []
 }
