@@ -1,8 +1,8 @@
 {
- "erzeugt": "2026-11-29T22:00:38Z",
- "letzter_scan": "2026-11-29T22:00:38Z",
- "spiele_geprueft": 107,
- "credits": 154,
+ "erzeugt": "2026-11-30T20:46:02Z",
+ "letzter_scan": "2026-11-30T20:46:02Z",
+ "spiele_geprueft": 175,
+ "credits": 134,
  "einstellungen": {
   "bankroll": 500,
   "kelly_anteil": 0.25,
@@ -11,7 +11,72 @@
  },
  "gescannt": [
   {
-   "name": "Coppa Italia",
+   "name": "Copa del Rey",
+   "gruppe": "Fußball",
+   "spiele": 27
+  },
+  {
+   "name": "NCAAB",
+   "gruppe": "Basketball",
+   "spiele": 46
+  },
+  {
+   "name": "NBA",
+   "gruppe": "Basketball",
+   "spiele": 7
+  },
+  {
+   "name": "NHL",
+   "gruppe": "Eishockey",
+   "spiele": 14
+  },
+  {
+   "name": "WNCAAB",
+   "gruppe": "Basketball",
+   "spiele": 3
+  },
+  {
+   "name": "Test Matches",
+   "gruppe": "Cricket",
+   "spiele": 1
+  },
+  {
+   "name": "One Day Internationals",
+   "gruppe": "Cricket",
+   "spiele": 1
+  },
+  {
+   "name": "NFL",
+   "gruppe": "American Football",
+   "spiele": 1
+  },
+  {
+   "name": "Mestis",
+   "gruppe": "Eishockey",
+   "spiele": 2
+  },
+  {
+   "name": "NBL",
+   "gruppe": "Basketball",
+   "spiele": 2
+  },
+  {
+   "name": "Premiership - Scotland",
+   "gruppe": "Fußball",
+   "spiele": 6
+  },
+  {
+   "name": "International Twenty20",
+   "gruppe": "Cricket",
+   "spiele": 1
+  },
+  {
+   "name": "AHL",
+   "gruppe": "Eishockey",
+   "spiele": 12
+  },
+  {
+   "name": "Liga MX",
    "gruppe": "Fußball",
    "spiele": 2
   },
@@ -21,19 +86,9 @@
    "spiele": 8
   },
   {
-   "name": "One Day Internationals",
-   "gruppe": "Cricket",
-   "spiele": 1
-  },
-  {
-   "name": "Copa del Rey",
+   "name": "Premier League",
    "gruppe": "Fußball",
-   "spiele": 18
-  },
-  {
-   "name": "League 2",
-   "gruppe": "Fußball",
-   "spiele": 12
+   "spiele": 10
   },
   {
    "name": "League 1",
@@ -41,24 +96,9 @@
    "spiele": 12
   },
   {
-   "name": "Turkey Super League",
+   "name": "League 2",
    "gruppe": "Fußball",
-   "spiele": 2
-  },
-  {
-   "name": "Denmark Superliga",
-   "gruppe": "Fußball",
-   "spiele": 1
-  },
-  {
-   "name": "Premier League",
-   "gruppe": "Fußball",
-   "spiele": 9
-  },
-  {
-   "name": "Premier League - Russia",
-   "gruppe": "Fußball",
-   "spiele": 1
+   "spiele": 11
   },
   {
    "name": "Liiga",
@@ -66,47 +106,12 @@
    "spiele": 7
   },
   {
-   "name": "NFL",
-   "gruppe": "American Football",
-   "spiele": 2
-  },
-  {
-   "name": "NBA",
-   "gruppe": "Basketball",
-   "spiele": 7
-  },
-  {
-   "name": "NCAAB",
-   "gruppe": "Basketball",
-   "spiele": 15
-  },
-  {
-   "name": "WNCAAB",
-   "gruppe": "Basketball",
-   "spiele": 3
-  },
-  {
    "name": "La Liga",
    "gruppe": "Fußball",
-   "spiele": 3
-  },
-  {
-   "name": "Serie A",
-   "gruppe": "Fußball",
    "spiele": 2
-  },
-  {
-   "name": "Brazil Série A",
-   "gruppe": "Fußball",
-   "spiele": 1
-  },
-  {
-   "name": "La Liga 2 - Spain",
-   "gruppe": "Fußball",
-   "spiele": 1
   }
  ],
- "ausgelassen": 10,
+ "ausgelassen": 0,
  "tipps": [
   {
    "id": 9,
@@ -123,15 +128,16 @@
    "einsatz": 1.2,
    "status": "offen",
    "gewinn": null,
-   "akt_quote": 3.9,
-   "akt_edge": 0.0279,
-   "akt_zeit": "2026-11-29T22:00:38Z",
-   "clv": 0.0279,
-   "prob_jetzt": 0.2636,
+   "akt_quote": 3.4,
+   "akt_edge": -0.0484,
+   "akt_zeit": "2026-11-30T20:45:59Z",
+   "clv": 0.0915,
+   "prob_jetzt": 0.2799,
    "analyse": {
-    "anzahl_buecher": 3,
-    "pinnacle": 0.2636,
-    "markt": 0.2552,
+    "anzahl_buecher": 10,
+    "pinnacle": 0.2799,
+    "betfair": 0.2683,
+    "markt": 0.2715,
     "sicherheit": "niedrig",
     "hauptquelle": "pinnacle"
    }
@@ -151,16 +157,16 @@
    "einsatz": 2.57,
    "status": "offen",
    "gewinn": null,
-   "akt_quote": 5.9,
-   "akt_edge": 0.1009,
-   "akt_zeit": "2026-11-29T22:00:38Z",
+   "akt_quote": 4.8,
+   "akt_edge": -0.1044,
+   "akt_zeit": "2026-11-30T20:45:59Z",
    "clv": 0.1009,
    "prob_jetzt": 0.1866,
    "analyse": {
-    "anzahl_buecher": 3,
+    "anzahl_buecher": 8,
     "pinnacle": 0.1866,
-    "markt": 0.1833,
-    "sicherheit": "mittel",
+    "markt": 0.1871,
+    "sicherheit": "niedrig",
     "hauptquelle": "pinnacle"
    }
   },
@@ -179,16 +185,17 @@
    "einsatz": 2.6,
    "status": "offen",
    "gewinn": null,
-   "akt_quote": 3.15,
-   "akt_edge": 0.0448,
-   "akt_zeit": "2026-11-29T22:00:38Z",
-   "clv": 0.0448,
-   "prob_jetzt": 0.3317,
+   "akt_quote": 2.5,
+   "akt_edge": -0.0938,
+   "akt_zeit": "2026-11-30T20:45:59Z",
+   "clv": 0.1418,
+   "prob_jetzt": 0.3625,
    "analyse": {
-    "anzahl_buecher": 3,
-    "pinnacle": 0.3317,
-    "markt": 0.325,
-    "sicherheit": "mittel",
+    "anzahl_buecher": 10,
+    "pinnacle": 0.3625,
+    "betfair": 0.3658,
+    "markt": 0.3519,
+    "sicherheit": "niedrig",
     "hauptquelle": "pinnacle"
    }
   }
@@ -379,7 +386,7 @@
   "gewinn": 0,
   "roi": null,
   "gewinn_flach": 0,
-  "clv": 0.0187,
+  "clv": 0.0365,
   "clv_anzahl": 9
  },
  "kurve": []
