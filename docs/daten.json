@@ -1,8 +1,8 @@
 {
- "erzeugt": "2026-12-01T05:29:15Z",
- "letzter_scan": "2026-12-01T05:29:15Z",
- "spiele_geprueft": 91,
- "credits": 492,
+ "erzeugt": "2026-12-02T05:20:51Z",
+ "letzter_scan": "2026-12-02T05:20:51Z",
+ "spiele_geprueft": 94,
+ "credits": 486,
  "einstellungen": {
   "bankroll": 500,
   "kelly_anteil": 0.25,
@@ -13,55 +13,26 @@
   {
    "name": "Copa del Rey",
    "gruppe": "Fußball",
-   "spiele": 30
+   "spiele": 20
+  },
+  {
+   "name": "Liiga",
+   "gruppe": "Eishockey",
+   "spiele": 7
   },
   {
    "name": "DFB-Pokal",
    "gruppe": "Fußball",
-   "spiele": 8
+   "spiele": 4
   },
   {
    "name": "NCAAB",
    "gruppe": "Basketball",
-   "spiele": 52
-  },
-  {
-   "name": "One Day Internationals",
-   "gruppe": "Cricket",
-   "spiele": 1
+   "spiele": 63
   }
  ],
- "ausgelassen": 17,
+ "ausgelassen": 21,
  "tipps": [
-  {
-   "id": 9,
-   "liga": "Copa del Rey",
-   "gruppe": "Fußball",
-   "anstoss": "2026-12-01T18:30:00Z",
-   "heim": "SD Huesca",
-   "gast": "Girona",
-   "tipp": "Unentschieden",
-   "buchmacher": "Winamax",
-   "quote": 3.9,
-   "prob": 0.2636,
-   "edge": 0.0279,
-   "einsatz": 1.2,
-   "status": "offen",
-   "gewinn": null,
-   "akt_quote": 3.4,
-   "akt_edge": -0.0484,
-   "akt_zeit": "2026-12-01T05:29:15Z",
-   "clv": 0.0915,
-   "prob_jetzt": 0.2799,
-   "analyse": {
-    "anzahl_buecher": 10,
-    "pinnacle": 0.2799,
-    "betfair": 0.2759,
-    "markt": 0.2735,
-    "sicherheit": "niedrig",
-    "hauptquelle": "pinnacle"
-   }
-  },
   {
    "id": 7,
    "liga": "Copa del Rey",
@@ -77,16 +48,16 @@
    "einsatz": 2.57,
    "status": "offen",
    "gewinn": null,
-   "akt_quote": 4.8,
-   "akt_edge": -0.1044,
-   "akt_zeit": "2026-12-01T05:29:15Z",
-   "clv": 0.1009,
-   "prob_jetzt": 0.1866,
+   "akt_quote": 4.4,
+   "akt_edge": -0.1337,
+   "akt_zeit": "2026-12-02T05:20:50Z",
+   "clv": 0.1616,
+   "prob_jetzt": 0.1969,
    "analyse": {
     "anzahl_buecher": 9,
-    "pinnacle": 0.1866,
-    "betfair": 0.1946,
-    "markt": 0.188,
+    "pinnacle": 0.1969,
+    "betfair": 0.2074,
+    "markt": 0.1987,
     "sicherheit": "niedrig",
     "hauptquelle": "pinnacle"
    }
@@ -108,20 +79,49 @@
    "gewinn": null,
    "akt_quote": 2.5,
    "akt_edge": -0.0938,
-   "akt_zeit": "2026-12-01T05:29:15Z",
+   "akt_zeit": "2026-12-02T05:20:50Z",
    "clv": 0.1418,
    "prob_jetzt": 0.3625,
    "analyse": {
     "anzahl_buecher": 10,
     "pinnacle": 0.3625,
-    "betfair": 0.3658,
-    "markt": 0.3519,
+    "betfair": 0.3619,
+    "markt": 0.3554,
     "sicherheit": "niedrig",
     "hauptquelle": "pinnacle"
    }
   }
  ],
  "verlauf": [
+  {
+   "id": 9,
+   "liga": "Copa del Rey",
+   "gruppe": "Fußball",
+   "anstoss": "2026-12-01T18:30:00Z",
+   "heim": "SD Huesca",
+   "gast": "Girona",
+   "tipp": "Unentschieden",
+   "buchmacher": "Winamax",
+   "quote": 3.9,
+   "prob": 0.2636,
+   "edge": 0.0279,
+   "einsatz": 1.2,
+   "status": "verloren",
+   "gewinn": -1.2,
+   "akt_quote": 3.4,
+   "akt_edge": -0.0484,
+   "akt_zeit": "2026-12-01T05:29:15Z",
+   "clv": 0.0915,
+   "prob_jetzt": 0.2799,
+   "analyse": {
+    "anzahl_buecher": 10,
+    "pinnacle": 0.2799,
+    "betfair": 0.2759,
+    "markt": 0.2735,
+    "sicherheit": "niedrig",
+    "hauptquelle": "pinnacle"
+   }
+  },
   {
    "id": 6,
    "liga": "Coupe de France",
@@ -299,21 +299,25 @@
  ],
  "bilanz": {
   "gesamt": 9,
-  "abgerechnet": 1,
-  "offen": 3,
+  "abgerechnet": 2,
+  "offen": 2,
   "treffer": 0,
-  "erwartet": 0.22,
-  "einsatz": 0.96,
-  "gewinn": -0.96,
+  "erwartet": 0.49,
+  "einsatz": 2.16,
+  "gewinn": -2.16,
   "roi": -1.0,
-  "gewinn_flach": -1,
-  "clv": 0.0365,
+  "gewinn_flach": -2,
+  "clv": 0.0432,
   "clv_anzahl": 9
  },
  "kurve": [
   {
    "t": "2026-11-28T17:00:00Z",
    "summe": -0.96
+  },
+  {
+   "t": "2026-12-01T18:30:00Z",
+   "summe": -2.16
   }
  ]
 }
