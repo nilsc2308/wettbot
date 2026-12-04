@@ -1,8 +1,8 @@
 {
- "erzeugt": "2026-12-03T09:46:21Z",
- "letzter_scan": "2026-12-03T09:46:21Z",
- "spiele_geprueft": 33,
- "credits": 480,
+ "erzeugt": "2026-12-04T16:37:39Z",
+ "letzter_scan": "2026-12-04T16:37:39Z",
+ "spiele_geprueft": 94,
+ "credits": 476,
  "einstellungen": {
   "bankroll": 500,
   "kelly_anteil": 0.25,
@@ -11,27 +11,27 @@
  },
  "gescannt": [
   {
-   "name": "Basketball Euroleague",
+   "name": "NCAAB",
    "gruppe": "Basketball",
-   "spiele": 10
+   "spiele": 39
   },
   {
-   "name": "SHL",
+   "name": "AHL",
+   "gruppe": "Eishockey",
+   "spiele": 19
+  },
+  {
+   "name": "Boxing",
+   "gruppe": "Boxen",
+   "spiele": 29
+  },
+  {
+   "name": "HockeyAllsvenskan",
    "gruppe": "Eishockey",
    "spiele": 7
-  },
-  {
-   "name": "Copa del Rey",
-   "gruppe": "Fußball",
-   "spiele": 7
-  },
-  {
-   "name": "Saudi Pro League",
-   "gruppe": "Fußball",
-   "spiele": 9
   }
  ],
- "ausgelassen": 38,
+ "ausgelassen": 44,
  "tipps": [],
  "verlauf": [
   {
