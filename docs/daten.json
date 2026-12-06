@@ -1,8 +1,8 @@
 {
- "erzeugt": "2026-12-05T16:47:11Z",
- "letzter_scan": "2026-12-05T16:47:11Z",
- "spiele_geprueft": 168,
- "credits": 468,
+ "erzeugt": "2026-12-06T16:46:57Z",
+ "letzter_scan": "2026-12-06T16:46:57Z",
+ "spiele_geprueft": 79,
+ "credits": 464,
  "einstellungen": {
   "bankroll": 500,
   "kelly_anteil": 0.25,
@@ -13,25 +13,25 @@
   {
    "name": "NCAAB",
    "gruppe": "Basketball",
-   "spiele": 113
+   "spiele": 35
   },
   {
-   "name": "MMA",
-   "gruppe": "MMA",
-   "spiele": 20
+   "name": "WNCAAB",
+   "gruppe": "Basketball",
+   "spiele": 22
   },
   {
-   "name": "Boxing",
-   "gruppe": "Boxen",
-   "spiele": 20
+   "name": "NFL",
+   "gruppe": "American Football",
+   "spiele": 13
   },
   {
    "name": "AHL",
    "gruppe": "Eishockey",
-   "spiele": 15
+   "spiele": 9
   }
  ],
- "ausgelassen": 44,
+ "ausgelassen": 26,
  "tipps": [],
  "verlauf": [
   {
