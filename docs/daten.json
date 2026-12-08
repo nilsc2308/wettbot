@@ -1,8 +1,8 @@
 {
- "erzeugt": "2026-12-08T03:58:23Z",
- "letzter_scan": "2026-12-08T03:58:23Z",
- "spiele_geprueft": 41,
- "credits": 460,
+ "erzeugt": "2026-12-08T19:59:09Z",
+ "letzter_scan": "2026-12-08T19:59:09Z",
+ "spiele_geprueft": 105,
+ "credits": 456,
  "einstellungen": {
   "bankroll": 500,
   "kelly_anteil": 0.25,
@@ -11,27 +11,27 @@
  },
  "gescannt": [
   {
-   "name": "Serie B - Italy",
-   "gruppe": "Fußball",
-   "spiele": 10
+   "name": "NCAAB",
+   "gruppe": "Basketball",
+   "spiele": 72
   },
   {
-   "name": "AHL",
+   "name": "NHL",
    "gruppe": "Eishockey",
-   "spiele": 9
+   "spiele": 13
   },
   {
    "name": "Champions League",
    "gruppe": "Fußball",
-   "spiele": 18
+   "spiele": 16
   },
   {
-   "name": "PWHL",
-   "gruppe": "Eishockey",
+   "name": "WNCAAB",
+   "gruppe": "Basketball",
    "spiele": 4
   }
  ],
- "ausgelassen": 10,
+ "ausgelassen": 20,
  "tipps": [],
  "verlauf": [
   {
