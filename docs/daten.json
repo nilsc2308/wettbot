@@ -1,8 +1,8 @@
 {
- "erzeugt": "2026-12-08T19:59:09Z",
- "letzter_scan": "2026-12-08T19:59:09Z",
- "spiele_geprueft": 105,
- "credits": 456,
+ "erzeugt": "2026-12-09T01:08:22Z",
+ "letzter_scan": "2026-12-09T01:08:22Z",
+ "spiele_geprueft": 6,
+ "credits": 452,
  "einstellungen": {
   "bankroll": 500,
   "kelly_anteil": 0.25,
@@ -11,27 +11,27 @@
  },
  "gescannt": [
   {
-   "name": "NCAAB",
+   "name": "NBA",
    "gruppe": "Basketball",
-   "spiele": 72
+   "spiele": 1
   },
   {
-   "name": "NHL",
-   "gruppe": "Eishockey",
-   "spiele": 13
+   "name": "NBL",
+   "gruppe": "Basketball",
+   "spiele": 3
   },
   {
-   "name": "Champions League",
+   "name": "Test Matches",
+   "gruppe": "Cricket",
+   "spiele": 1
+  },
+  {
+   "name": "K League 1",
    "gruppe": "Fußball",
-   "spiele": 16
-  },
-  {
-   "name": "WNCAAB",
-   "gruppe": "Basketball",
-   "spiele": 4
+   "spiele": 1
   }
  ],
- "ausgelassen": 20,
+ "ausgelassen": 21,
  "tipps": [],
  "verlauf": [
   {
