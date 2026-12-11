@@ -1,8 +1,8 @@
 {
- "erzeugt": "2026-12-10T05:27:22Z",
- "letzter_scan": "2026-12-10T05:27:22Z",
- "spiele_geprueft": 61,
- "credits": 442,
+ "erzeugt": "2026-12-11T01:01:43Z",
+ "letzter_scan": "2026-12-11T01:01:43Z",
+ "spiele_geprueft": 43,
+ "credits": 437,
  "einstellungen": {
   "bankroll": 500,
   "kelly_anteil": 0.25,
@@ -11,32 +11,32 @@
  },
  "gescannt": [
   {
-   "name": "Saudi Pro League",
-   "gruppe": "Fußball",
-   "spiele": 9
+   "name": "NBA",
+   "gruppe": "Basketball",
+   "spiele": 8
   },
   {
-   "name": "Boxing",
-   "gruppe": "Boxen",
-   "spiele": 30
+   "name": "WNCAAB",
+   "gruppe": "Basketball",
+   "spiele": 4
   },
   {
-   "name": "UEFA Europa Conference League",
-   "gruppe": "Fußball",
-   "spiele": 18
-  },
-  {
-   "name": "Mestis",
+   "name": "NHL",
    "gruppe": "Eishockey",
-   "spiele": 3
+   "spiele": 7
   },
   {
-   "name": "International Twenty20",
-   "gruppe": "Cricket",
-   "spiele": 1
+   "name": "A-League",
+   "gruppe": "Fußball",
+   "spiele": 6
+  },
+  {
+   "name": "NCAAB",
+   "gruppe": "Basketball",
+   "spiele": 18
   }
  ],
- "ausgelassen": 33,
+ "ausgelassen": 45,
  "tipps": [],
  "verlauf": [
   {
