@@ -1,8 +1,8 @@
 {
- "erzeugt": "2026-12-11T07:26:45Z",
- "letzter_scan": "2026-12-11T07:26:45Z",
- "spiele_geprueft": 53,
- "credits": 432,
+ "erzeugt": "2026-12-12T01:06:46Z",
+ "letzter_scan": "2026-12-12T01:06:46Z",
+ "spiele_geprueft": 111,
+ "credits": 427,
  "einstellungen": {
   "bankroll": 500,
   "kelly_anteil": 0.25,
@@ -11,32 +11,32 @@
  },
  "gescannt": [
   {
-   "name": "Liiga",
-   "gruppe": "Eishockey",
-   "spiele": 8
+   "name": "3. Liga - Germany",
+   "gruppe": "Fußball",
+   "spiele": 9
   },
   {
-   "name": "HockeyAllsvenskan",
-   "gruppe": "Eishockey",
+   "name": "NCAAB",
+   "gruppe": "Basketball",
+   "spiele": 74
+  },
+  {
+   "name": "Championship",
+   "gruppe": "Fußball",
+   "spiele": 11
+  },
+  {
+   "name": "Bundesliga 2 - Germany",
+   "gruppe": "Fußball",
    "spiele": 7
   },
   {
-   "name": "Ligue 2 - France",
+   "name": "J League",
    "gruppe": "Fußball",
-   "spiele": 8
-  },
-  {
-   "name": "Boxing",
-   "gruppe": "Boxen",
-   "spiele": 24
-  },
-  {
-   "name": "Saudi Pro League",
-   "gruppe": "Fußball",
-   "spiele": 6
+   "spiele": 10
   }
  ],
- "ausgelassen": 42,
+ "ausgelassen": 45,
  "tipps": [],
  "verlauf": [
   {
