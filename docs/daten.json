@@ -1,8 +1,8 @@
 {
- "erzeugt": "2026-12-13T05:48:48Z",
- "letzter_scan": "2026-12-13T05:48:48Z",
- "spiele_geprueft": 29,
- "credits": 422,
+ "erzeugt": "2026-12-14T05:25:53Z",
+ "letzter_scan": "2026-12-14T05:25:53Z",
+ "spiele_geprueft": 21,
+ "credits": 417,
  "einstellungen": {
   "bankroll": 500,
   "kelly_anteil": 0.25,
@@ -11,32 +11,32 @@
  },
  "gescannt": [
   {
-   "name": "Eliteserien - Norway",
+   "name": "Frauen-Bundesliga",
    "gruppe": "Fußball",
-   "spiele": 8
+   "spiele": 1
   },
   {
-   "name": "Handball-Bundesliga",
-   "gruppe": "Handball",
-   "spiele": 5
+   "name": "Super League - Greece",
+   "gruppe": "Fußball",
+   "spiele": 2
   },
   {
-   "name": "Premier League",
-   "gruppe": "Fußball",
+   "name": "Liiga",
+   "gruppe": "Eishockey",
    "spiele": 6
   },
   {
-   "name": "Dutch Eredivisie",
-   "gruppe": "Fußball",
-   "spiele": 5
+   "name": "NCAAB",
+   "gruppe": "Basketball",
+   "spiele": 11
   },
   {
    "name": "Turkey Super League",
    "gruppe": "Fußball",
-   "spiele": 5
+   "spiele": 1
   }
  ],
- "ausgelassen": 32,
+ "ausgelassen": 23,
  "tipps": [],
  "verlauf": [
   {
