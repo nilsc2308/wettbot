@@ -1,8 +1,8 @@
 {
- "erzeugt": "2026-12-15T04:25:20Z",
- "letzter_scan": "2026-12-15T04:25:20Z",
- "spiele_geprueft": 25,
- "credits": 411,
+ "erzeugt": "2026-12-15T11:49:05Z",
+ "letzter_scan": "2026-12-15T11:49:05Z",
+ "spiele_geprueft": 70,
+ "credits": 406,
  "einstellungen": {
   "bankroll": 500,
   "kelly_anteil": 0.25,
@@ -11,34 +11,29 @@
  },
  "gescannt": [
   {
-   "name": "Big Bash",
-   "gruppe": "Cricket",
-   "spiele": 2
+   "name": "Basketball Euroleague",
+   "gruppe": "Basketball",
+   "spiele": 14
   },
   {
-   "name": "A-League",
+   "name": "Copa del Rey",
    "gruppe": "Fußball",
-   "spiele": 1
+   "spiele": 12
   },
   {
-   "name": "Saudi Pro League",
+   "name": "League 1",
    "gruppe": "Fußball",
-   "spiele": 7
+   "spiele": 3
   },
   {
-   "name": "EFL Cup",
-   "gruppe": "Fußball",
-   "spiele": 4
+   "name": "NCAAB",
+   "gruppe": "Basketball",
+   "spiele": 35
   },
   {
-   "name": "UEFA Champions League Women",
-   "gruppe": "Fußball",
-   "spiele": 9
-  },
-  {
-   "name": "Ekstraklasa - Poland",
-   "gruppe": "Fußball",
-   "spiele": 2
+   "name": "Liiga",
+   "gruppe": "Eishockey",
+   "spiele": 6
   }
  ],
  "ausgelassen": 19,
