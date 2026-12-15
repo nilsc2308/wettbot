@@ -1,8 +1,8 @@
 {
- "erzeugt": "2026-12-14T05:25:53Z",
- "letzter_scan": "2026-12-14T05:25:53Z",
- "spiele_geprueft": 21,
- "credits": 417,
+ "erzeugt": "2026-12-15T04:25:20Z",
+ "letzter_scan": "2026-12-15T04:25:20Z",
+ "spiele_geprueft": 25,
+ "credits": 411,
  "einstellungen": {
   "bankroll": 500,
   "kelly_anteil": 0.25,
@@ -11,32 +11,37 @@
  },
  "gescannt": [
   {
-   "name": "Frauen-Bundesliga",
-   "gruppe": "Fußball",
-   "spiele": 1
-  },
-  {
-   "name": "Super League - Greece",
-   "gruppe": "Fußball",
+   "name": "Big Bash",
+   "gruppe": "Cricket",
    "spiele": 2
   },
   {
-   "name": "Liiga",
-   "gruppe": "Eishockey",
-   "spiele": 6
-  },
-  {
-   "name": "NCAAB",
-   "gruppe": "Basketball",
-   "spiele": 11
-  },
-  {
-   "name": "Turkey Super League",
+   "name": "A-League",
    "gruppe": "Fußball",
    "spiele": 1
+  },
+  {
+   "name": "Saudi Pro League",
+   "gruppe": "Fußball",
+   "spiele": 7
+  },
+  {
+   "name": "EFL Cup",
+   "gruppe": "Fußball",
+   "spiele": 4
+  },
+  {
+   "name": "UEFA Champions League Women",
+   "gruppe": "Fußball",
+   "spiele": 9
+  },
+  {
+   "name": "Ekstraklasa - Poland",
+   "gruppe": "Fußball",
+   "spiele": 2
   }
  ],
- "ausgelassen": 23,
+ "ausgelassen": 19,
  "tipps": [],
  "verlauf": [
   {
