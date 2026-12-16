@@ -1,8 +1,8 @@
 {
- "erzeugt": "2026-12-16T03:26:01Z",
- "letzter_scan": "2026-12-16T03:26:01Z",
- "spiele_geprueft": 26,
- "credits": 400,
+ "erzeugt": "2026-12-16T07:16:39Z",
+ "letzter_scan": "2026-12-16T07:16:39Z",
+ "spiele_geprueft": 50,
+ "credits": 394,
  "einstellungen": {
   "bankroll": 500,
   "kelly_anteil": 0.25,
@@ -11,37 +11,37 @@
  },
  "gescannt": [
   {
-   "name": "J League",
+   "name": "HockeyAllsvenskan",
+   "gruppe": "Eishockey",
+   "spiele": 7
+  },
+  {
+   "name": "Copa del Rey",
    "gruppe": "Fußball",
-   "spiele": 2
+   "spiele": 7
   },
   {
-   "name": "Saudi Pro League",
-   "gruppe": "Fußball",
-   "spiele": 6
+   "name": "Liiga",
+   "gruppe": "Eishockey",
+   "spiele": 7
   },
   {
-   "name": "One Day Internationals",
-   "gruppe": "Cricket",
-   "spiele": 1
-  },
-  {
-   "name": "NBL",
-   "gruppe": "Basketball",
-   "spiele": 3
-  },
-  {
-   "name": "NBA",
-   "gruppe": "Basketball",
+   "name": "AHL",
+   "gruppe": "Eishockey",
    "spiele": 12
   },
   {
-   "name": "Big Bash",
-   "gruppe": "Cricket",
-   "spiele": 2
+   "name": "Basketball Euroleague",
+   "gruppe": "Basketball",
+   "spiele": 13
+  },
+  {
+   "name": "Mestis",
+   "gruppe": "Eishockey",
+   "spiele": 4
   }
  ],
- "ausgelassen": 20,
+ "ausgelassen": 21,
  "tipps": [],
  "verlauf": [
   {
