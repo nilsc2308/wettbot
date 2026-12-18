@@ -1,8 +1,8 @@
 {
- "erzeugt": "2026-12-18T14:38:59Z",
- "letzter_scan": "2026-12-18T14:38:59Z",
- "spiele_geprueft": 125,
- "credits": 371,
+ "erzeugt": "2026-12-18T19:28:09Z",
+ "letzter_scan": "2026-12-18T19:28:09Z",
+ "spiele_geprueft": 44,
+ "credits": 365,
  "einstellungen": {
   "bankroll": 500,
   "kelly_anteil": 0.25,
@@ -11,37 +11,37 @@
  },
  "gescannt": [
   {
-   "name": "NCAAB",
-   "gruppe": "Basketball",
-   "spiele": 34
-  },
-  {
-   "name": "NBA",
-   "gruppe": "Basketball",
-   "spiele": 12
-  },
-  {
-   "name": "Coupe de France",
+   "name": "J League",
    "gruppe": "Fußball",
-   "spiele": 26
+   "spiele": 10
   },
   {
-   "name": "AHL",
+   "name": "NHL",
    "gruppe": "Eishockey",
-   "spiele": 17
+   "spiele": 16
   },
   {
-   "name": "MMA",
-   "gruppe": "MMA",
-   "spiele": 29
+   "name": "WNCAAB",
+   "gruppe": "Basketball",
+   "spiele": 4
   },
   {
-   "name": "HockeyAllsvenskan",
-   "gruppe": "Eishockey",
-   "spiele": 7
+   "name": "Basketball Euroleague",
+   "gruppe": "Basketball",
+   "spiele": 3
+  },
+  {
+   "name": "A-League",
+   "gruppe": "Fußball",
+   "spiele": 5
+  },
+  {
+   "name": "NCAAF",
+   "gruppe": "American Football",
+   "spiele": 6
   }
  ],
- "ausgelassen": 39,
+ "ausgelassen": 38,
  "tipps": [],
  "verlauf": [
   {
