@@ -1,8 +1,8 @@
 {
- "erzeugt": "2026-12-19T13:48:49Z",
- "letzter_scan": "2026-12-19T13:48:49Z",
- "spiele_geprueft": 165,
- "credits": 359,
+ "erzeugt": "2026-12-19T18:59:27Z",
+ "letzter_scan": "2026-12-19T18:59:27Z",
+ "spiele_geprueft": 49,
+ "credits": 353,
  "einstellungen": {
   "bankroll": 500,
   "kelly_anteil": 0.25,
@@ -11,37 +11,37 @@
  },
  "gescannt": [
   {
-   "name": "NCAAB",
+   "name": "Boxing",
+   "gruppe": "Boxen",
+   "spiele": 14
+  },
+  {
+   "name": "WNCAAB",
    "gruppe": "Basketball",
-   "spiele": 83
+   "spiele": 7
   },
   {
-   "name": "MMA",
-   "gruppe": "MMA",
-   "spiele": 29
-  },
-  {
-   "name": "AHL",
+   "name": "NHL",
    "gruppe": "Eishockey",
-   "spiele": 17
+   "spiele": 16
   },
   {
-   "name": "Coupe de France",
-   "gruppe": "Fußball",
-   "spiele": 17
+   "name": "NBA",
+   "gruppe": "Basketball",
+   "spiele": 4
   },
   {
-   "name": "League 2",
-   "gruppe": "Fußball",
-   "spiele": 10
+   "name": "NCAAF FCS",
+   "gruppe": "American Football",
+   "spiele": 2
   },
   {
-   "name": "League 1",
+   "name": "Belgium First Div",
    "gruppe": "Fußball",
-   "spiele": 9
+   "spiele": 6
   }
  ],
- "ausgelassen": 34,
+ "ausgelassen": 31,
  "tipps": [],
  "verlauf": [
   {
