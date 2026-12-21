@@ -1,8 +1,8 @@
 {
- "erzeugt": "2026-12-20T19:00:28Z",
- "letzter_scan": "2026-12-20T19:00:27Z",
- "spiele_geprueft": 16,
- "credits": 339,
+ "erzeugt": "2026-12-21T17:31:49Z",
+ "letzter_scan": "2026-12-21T17:31:49Z",
+ "spiele_geprueft": 92,
+ "credits": 332,
  "einstellungen": {
   "bankroll": 500,
   "kelly_anteil": 0.25,
@@ -11,42 +11,42 @@
  },
  "gescannt": [
   {
-   "name": "Boxing",
-   "gruppe": "Boxen",
-   "spiele": 3
+   "name": "NCAAB",
+   "gruppe": "Basketball",
+   "spiele": 47
   },
   {
-   "name": "PWHL",
+   "name": "NBA",
+   "gruppe": "Basketball",
+   "spiele": 10
+  },
+  {
+   "name": "WNCAAB",
+   "gruppe": "Basketball",
+   "spiele": 7
+  },
+  {
+   "name": "NHL",
    "gruppe": "Eishockey",
-   "spiele": 2
-  },
-  {
-   "name": "Serie A",
-   "gruppe": "Fußball",
-   "spiele": 1
-  },
-  {
-   "name": "La Liga",
-   "gruppe": "Fußball",
-   "spiele": 2
+   "spiele": 15
   },
   {
    "name": "Primeira Liga - Portugal",
    "gruppe": "Fußball",
-   "spiele": 5
+   "spiele": 4
   },
   {
-   "name": "La Liga 2 - Spain",
-   "gruppe": "Fußball",
-   "spiele": 2
-  },
-  {
-   "name": "Dutch Eredivisie",
+   "name": "Premier League",
    "gruppe": "Fußball",
    "spiele": 1
+  },
+  {
+   "name": "NCAAF",
+   "gruppe": "American Football",
+   "spiele": 8
   }
  ],
- "ausgelassen": 20,
+ "ausgelassen": 12,
  "tipps": [],
  "verlauf": [
   {
