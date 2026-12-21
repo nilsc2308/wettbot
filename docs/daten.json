@@ -1,8 +1,8 @@
 {
- "erzeugt": "2026-12-21T17:31:49Z",
- "letzter_scan": "2026-12-21T17:31:49Z",
- "spiele_geprueft": 92,
- "credits": 332,
+ "erzeugt": "2026-12-21T22:21:42Z",
+ "letzter_scan": "2026-12-21T22:21:42Z",
+ "spiele_geprueft": 20,
+ "credits": 325,
  "einstellungen": {
   "bankroll": 500,
   "kelly_anteil": 0.25,
@@ -11,42 +11,42 @@
  },
  "gescannt": [
   {
-   "name": "NCAAB",
+   "name": "NBL",
    "gruppe": "Basketball",
-   "spiele": 47
+   "spiele": 2
   },
   {
-   "name": "NBA",
-   "gruppe": "Basketball",
-   "spiele": 10
+   "name": "Big Bash",
+   "gruppe": "Cricket",
+   "spiele": 2
   },
   {
-   "name": "WNCAAB",
-   "gruppe": "Basketball",
-   "spiele": 7
+   "name": "NFL",
+   "gruppe": "American Football",
+   "spiele": 1
   },
   {
-   "name": "NHL",
+   "name": "AHL",
    "gruppe": "Eishockey",
-   "spiele": 15
+   "spiele": 1
   },
   {
-   "name": "Primeira Liga - Portugal",
+   "name": "EFL Trophy",
    "gruppe": "Fußball",
    "spiele": 4
   },
   {
-   "name": "Premier League",
-   "gruppe": "Fußball",
+   "name": "International Twenty20",
+   "gruppe": "Cricket",
    "spiele": 1
   },
   {
-   "name": "NCAAF",
-   "gruppe": "American Football",
-   "spiele": 8
+   "name": "Handball-Bundesliga",
+   "gruppe": "Handball",
+   "spiele": 9
   }
  ],
- "ausgelassen": 12,
+ "ausgelassen": 10,
  "tipps": [],
  "verlauf": [
   {
