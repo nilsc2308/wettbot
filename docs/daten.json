@@ -1,8 +1,8 @@
 {
- "erzeugt": "2026-12-23T15:28:00Z",
- "letzter_scan": "2026-12-23T15:28:00Z",
- "spiele_geprueft": 53,
- "credits": 310,
+ "erzeugt": "2026-12-23T20:26:29Z",
+ "letzter_scan": "2026-12-23T20:26:29Z",
+ "spiele_geprueft": 52,
+ "credits": 302,
  "einstellungen": {
   "bankroll": 500,
   "kelly_anteil": 0.25,
@@ -11,6 +11,31 @@
  },
  "gescannt": [
   {
+   "name": "NBL",
+   "gruppe": "Basketball",
+   "spiele": 3
+  },
+  {
+   "name": "Big Bash",
+   "gruppe": "Cricket",
+   "spiele": 3
+  },
+  {
+   "name": "Boxing",
+   "gruppe": "Boxen",
+   "spiele": 8
+  },
+  {
+   "name": "NFL",
+   "gruppe": "American Football",
+   "spiele": 4
+  },
+  {
+   "name": "International Twenty20",
+   "gruppe": "Cricket",
+   "spiele": 1
+  },
+  {
    "name": "NBA",
    "gruppe": "Basketball",
    "spiele": 20
@@ -18,40 +43,15 @@
   {
    "name": "NCAAB",
    "gruppe": "Basketball",
-   "spiele": 9
-  },
-  {
-   "name": "WNCAAB",
-   "gruppe": "Basketball",
    "spiele": 6
-  },
-  {
-   "name": "Basketball Euroleague",
-   "gruppe": "Basketball",
-   "spiele": 5
   },
   {
    "name": "NCAAF",
    "gruppe": "American Football",
-   "spiele": 6
-  },
-  {
-   "name": "Handball-Bundesliga",
-   "gruppe": "Handball",
-   "spiele": 4
-  },
-  {
-   "name": "PWHL",
-   "gruppe": "Eishockey",
-   "spiele": 2
-  },
-  {
-   "name": "Super League - Greece",
-   "gruppe": "Fußball",
-   "spiele": 1
+   "spiele": 7
   }
  ],
- "ausgelassen": 5,
+ "ausgelassen": 1,
  "tipps": [],
  "verlauf": [
   {
