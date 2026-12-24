@@ -1,8 +1,8 @@
 {
- "erzeugt": "2026-12-23T20:26:29Z",
- "letzter_scan": "2026-12-23T20:26:29Z",
- "spiele_geprueft": 52,
- "credits": 302,
+ "erzeugt": "2026-12-24T15:22:25Z",
+ "letzter_scan": "2026-12-24T15:22:25Z",
+ "spiele_geprueft": 63,
+ "credits": 293,
  "einstellungen": {
   "bankroll": 500,
   "kelly_anteil": 0.25,
@@ -11,47 +11,52 @@
  },
  "gescannt": [
   {
-   "name": "NBL",
-   "gruppe": "Basketball",
-   "spiele": 3
-  },
-  {
-   "name": "Big Bash",
-   "gruppe": "Cricket",
-   "spiele": 3
-  },
-  {
    "name": "Boxing",
    "gruppe": "Boxen",
    "spiele": 8
   },
   {
-   "name": "NFL",
-   "gruppe": "American Football",
-   "spiele": 4
-  },
-  {
-   "name": "International Twenty20",
-   "gruppe": "Cricket",
-   "spiele": 1
-  },
-  {
-   "name": "NBA",
-   "gruppe": "Basketball",
-   "spiele": 20
-  },
-  {
-   "name": "NCAAB",
-   "gruppe": "Basketball",
-   "spiele": 6
-  },
-  {
    "name": "NCAAF",
    "gruppe": "American Football",
    "spiele": 7
+  },
+  {
+   "name": "NFL",
+   "gruppe": "American Football",
+   "spiele": 6
+  },
+  {
+   "name": "Premier League",
+   "gruppe": "Fußball",
+   "spiele": 8
+  },
+  {
+   "name": "Premiership - Scotland",
+   "gruppe": "Fußball",
+   "spiele": 6
+  },
+  {
+   "name": "Championship",
+   "gruppe": "Fußball",
+   "spiele": 12
+  },
+  {
+   "name": "Liiga",
+   "gruppe": "Eishockey",
+   "spiele": 8
+  },
+  {
+   "name": "Test Matches",
+   "gruppe": "Cricket",
+   "spiele": 2
+  },
+  {
+   "name": "SHL",
+   "gruppe": "Eishockey",
+   "spiele": 6
   }
  ],
- "ausgelassen": 1,
+ "ausgelassen": 7,
  "tipps": [],
  "verlauf": [
   {
