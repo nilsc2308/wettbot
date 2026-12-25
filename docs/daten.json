@@ -1,8 +1,8 @@
 {
- "erzeugt": "2026-12-24T15:22:25Z",
- "letzter_scan": "2026-12-24T15:22:25Z",
- "spiele_geprueft": 63,
- "credits": 293,
+ "erzeugt": "2026-12-25T15:26:26Z",
+ "letzter_scan": "2026-12-25T15:26:26Z",
+ "spiele_geprueft": 85,
+ "credits": 283,
  "einstellungen": {
   "bankroll": 500,
   "kelly_anteil": 0.25,
@@ -11,39 +11,14 @@
  },
  "gescannt": [
   {
-   "name": "Boxing",
-   "gruppe": "Boxen",
-   "spiele": 8
-  },
-  {
-   "name": "NCAAF",
-   "gruppe": "American Football",
-   "spiele": 7
+   "name": "NBA",
+   "gruppe": "Basketball",
+   "spiele": 5
   },
   {
    "name": "NFL",
    "gruppe": "American Football",
-   "spiele": 6
-  },
-  {
-   "name": "Premier League",
-   "gruppe": "Fußball",
-   "spiele": 8
-  },
-  {
-   "name": "Premiership - Scotland",
-   "gruppe": "Fußball",
-   "spiele": 6
-  },
-  {
-   "name": "Championship",
-   "gruppe": "Fußball",
-   "spiele": 12
-  },
-  {
-   "name": "Liiga",
-   "gruppe": "Eishockey",
-   "spiele": 8
+   "spiele": 14
   },
   {
    "name": "Test Matches",
@@ -51,12 +26,42 @@
    "spiele": 2
   },
   {
-   "name": "SHL",
+   "name": "Premier League",
+   "gruppe": "Fußball",
+   "spiele": 10
+  },
+  {
+   "name": "Serie B - Italy",
+   "gruppe": "Fußball",
+   "spiele": 10
+  },
+  {
+   "name": "HockeyAllsvenskan",
    "gruppe": "Eishockey",
-   "spiele": 6
+   "spiele": 7
+  },
+  {
+   "name": "A-League",
+   "gruppe": "Fußball",
+   "spiele": 4
+  },
+  {
+   "name": "League 1",
+   "gruppe": "Fußball",
+   "spiele": 12
+  },
+  {
+   "name": "League 2",
+   "gruppe": "Fußball",
+   "spiele": 12
+  },
+  {
+   "name": "Belgium First Div",
+   "gruppe": "Fußball",
+   "spiele": 9
   }
  ],
- "ausgelassen": 7,
+ "ausgelassen": 9,
  "tipps": [],
  "verlauf": [
   {
