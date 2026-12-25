@@ -1,8 +1,8 @@
 {
- "erzeugt": "2026-12-25T15:26:26Z",
- "letzter_scan": "2026-12-25T15:26:26Z",
- "spiele_geprueft": 85,
- "credits": 283,
+ "erzeugt": "2026-12-25T20:23:48Z",
+ "letzter_scan": "2026-12-25T20:23:48Z",
+ "spiele_geprueft": 55,
+ "credits": 274,
  "einstellungen": {
   "bankroll": 500,
   "kelly_anteil": 0.25,
@@ -11,57 +11,52 @@
  },
  "gescannt": [
   {
-   "name": "NBA",
-   "gruppe": "Basketball",
-   "spiele": 5
-  },
-  {
-   "name": "NFL",
-   "gruppe": "American Football",
-   "spiele": 14
-  },
-  {
-   "name": "Test Matches",
+   "name": "Big Bash",
    "gruppe": "Cricket",
+   "spiele": 3
+  },
+  {
+   "name": "Primeira Liga - Portugal",
+   "gruppe": "Fußball",
+   "spiele": 3
+  },
+  {
+   "name": "AHL",
+   "gruppe": "Eishockey",
+   "spiele": 11
+  },
+  {
+   "name": "NHL",
+   "gruppe": "Eishockey",
+   "spiele": 11
+  },
+  {
+   "name": "NBL",
+   "gruppe": "Basketball",
    "spiele": 2
   },
   {
-   "name": "Premier League",
+   "name": "International Twenty20",
+   "gruppe": "Cricket",
+   "spiele": 1
+  },
+  {
+   "name": "Premiership - Scotland",
    "gruppe": "Fußball",
-   "spiele": 10
+   "spiele": 6
   },
   {
-   "name": "Serie B - Italy",
-   "gruppe": "Fußball",
-   "spiele": 10
+   "name": "NCAAF",
+   "gruppe": "American Football",
+   "spiele": 6
   },
   {
-   "name": "HockeyAllsvenskan",
-   "gruppe": "Eishockey",
-   "spiele": 7
-  },
-  {
-   "name": "A-League",
-   "gruppe": "Fußball",
-   "spiele": 4
-  },
-  {
-   "name": "League 1",
+   "name": "Championship",
    "gruppe": "Fußball",
    "spiele": 12
-  },
-  {
-   "name": "League 2",
-   "gruppe": "Fußball",
-   "spiele": 12
-  },
-  {
-   "name": "Belgium First Div",
-   "gruppe": "Fußball",
-   "spiele": 9
   }
  ],
- "ausgelassen": 9,
+ "ausgelassen": 12,
  "tipps": [],
  "verlauf": [
   {
