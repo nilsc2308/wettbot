@@ -1,8 +1,8 @@
 {
- "erzeugt": "2026-12-25T20:23:48Z",
- "letzter_scan": "2026-12-25T20:23:48Z",
- "spiele_geprueft": 55,
- "credits": 274,
+ "erzeugt": "2026-12-26T14:39:00Z",
+ "letzter_scan": "2026-12-26T14:39:00Z",
+ "spiele_geprueft": 91,
+ "credits": 264,
  "einstellungen": {
   "bankroll": 500,
   "kelly_anteil": 0.25,
@@ -11,19 +11,24 @@
  },
  "gescannt": [
   {
-   "name": "Big Bash",
-   "gruppe": "Cricket",
-   "spiele": 3
-  },
-  {
-   "name": "Primeira Liga - Portugal",
+   "name": "League 1",
    "gruppe": "Fußball",
-   "spiele": 3
+   "spiele": 12
   },
   {
-   "name": "AHL",
+   "name": "League 2",
+   "gruppe": "Fußball",
+   "spiele": 12
+  },
+  {
+   "name": "Championship",
+   "gruppe": "Fußball",
+   "spiele": 10
+  },
+  {
+   "name": "Liiga",
    "gruppe": "Eishockey",
-   "spiele": 11
+   "spiele": 8
   },
   {
    "name": "NHL",
@@ -31,14 +36,14 @@
    "spiele": 11
   },
   {
-   "name": "NBL",
+   "name": "NBA",
    "gruppe": "Basketball",
-   "spiele": 2
+   "spiele": 8
   },
   {
-   "name": "International Twenty20",
-   "gruppe": "Cricket",
-   "spiele": 1
+   "name": "Premier League",
+   "gruppe": "Fußball",
+   "spiele": 9
   },
   {
    "name": "Premiership - Scotland",
@@ -48,12 +53,12 @@
   {
    "name": "NCAAF",
    "gruppe": "American Football",
-   "spiele": 6
+   "spiele": 7
   },
   {
-   "name": "Championship",
+   "name": "Belgium First Div",
    "gruppe": "Fußball",
-   "spiele": 12
+   "spiele": 8
   }
  ],
  "ausgelassen": 12,
