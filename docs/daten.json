@@ -1,8 +1,8 @@
 {
- "erzeugt": "2026-12-27T15:01:26Z",
- "letzter_scan": "2026-12-27T15:01:26Z",
- "spiele_geprueft": 69,
- "credits": 243,
+ "erzeugt": "2026-12-27T19:24:42Z",
+ "letzter_scan": "2026-12-27T19:24:42Z",
+ "spiele_geprueft": 67,
+ "credits": 232,
  "einstellungen": {
   "bankroll": 500,
   "kelly_anteil": 0.25,
@@ -11,62 +11,62 @@
  },
  "gescannt": [
   {
-   "name": "NBA",
-   "gruppe": "Basketball",
-   "spiele": 12
+   "name": "Test Matches",
+   "gruppe": "Cricket",
+   "spiele": 2
   },
   {
-   "name": "AHL",
-   "gruppe": "Eishockey",
-   "spiele": 15
-  },
-  {
-   "name": "NFL",
-   "gruppe": "American Football",
-   "spiele": 10
-  },
-  {
-   "name": "NHL",
-   "gruppe": "Eishockey",
-   "spiele": 7
-  },
-  {
-   "name": "HockeyAllsvenskan",
+   "name": "Mestis",
    "gruppe": "Eishockey",
    "spiele": 4
   },
   {
-   "name": "Belgium First Div",
-   "gruppe": "Fußball",
-   "spiele": 3
-  },
-  {
-   "name": "Premier League",
-   "gruppe": "Fußball",
-   "spiele": 5
-  },
-  {
-   "name": "WNCAAB",
-   "gruppe": "Basketball",
-   "spiele": 2
-  },
-  {
-   "name": "PWHL",
-   "gruppe": "Eishockey",
-   "spiele": 3
-  },
-  {
-   "name": "Serie B - Italy",
-   "gruppe": "Fußball",
-   "spiele": 2
-  },
-  {
-   "name": "Primeira Liga - Portugal",
-   "gruppe": "Fußball",
+   "name": "MMA",
+   "gruppe": "MMA",
    "spiele": 6
+  },
+  {
+   "name": "Basketball Euroleague",
+   "gruppe": "Basketball",
+   "spiele": 8
+  },
+  {
+   "name": "NCAAB",
+   "gruppe": "Basketball",
+   "spiele": 15
+  },
+  {
+   "name": "Championship",
+   "gruppe": "Fußball",
+   "spiele": 12
+  },
+  {
+   "name": "Liiga",
+   "gruppe": "Eishockey",
+   "spiele": 7
+  },
+  {
+   "name": "NCAAF",
+   "gruppe": "American Football",
+   "spiele": 6
+  },
+  {
+   "name": "A-League",
+   "gruppe": "Fußball",
+   "spiele": 3
+  },
+  {
+   "name": "NBL",
+   "gruppe": "Basketball",
+   "spiele": 1
+  },
+  {
+   "name": "Big Bash",
+   "gruppe": "Cricket",
+   "spiele": 3
   }
  ],
- "ausgelassen": 9,
+ "ausgelassen": 8,
  "tipps": [],
  "verlauf": [
   {
