@@ -1,8 +1,8 @@
 {
- "erzeugt": "2026-12-27T19:24:42Z",
- "letzter_scan": "2026-12-27T19:24:42Z",
- "spiele_geprueft": 67,
- "credits": 232,
+ "erzeugt": "2026-12-28T18:29:13Z",
+ "letzter_scan": "2026-12-28T18:29:13Z",
+ "spiele_geprueft": 112,
+ "credits": 219,
  "einstellungen": {
   "bankroll": 500,
   "kelly_anteil": 0.25,
@@ -11,62 +11,72 @@
  },
  "gescannt": [
   {
-   "name": "Test Matches",
-   "gruppe": "Cricket",
-   "spiele": 2
-  },
-  {
-   "name": "Mestis",
-   "gruppe": "Eishockey",
-   "spiele": 4
-  },
-  {
-   "name": "MMA",
-   "gruppe": "MMA",
-   "spiele": 6
-  },
-  {
-   "name": "Basketball Euroleague",
-   "gruppe": "Basketball",
-   "spiele": 8
-  },
-  {
    "name": "NCAAB",
    "gruppe": "Basketball",
    "spiele": 15
   },
   {
-   "name": "Championship",
-   "gruppe": "Fußball",
-   "spiele": 12
+   "name": "WNCAAB",
+   "gruppe": "Basketball",
+   "spiele": 10
   },
   {
-   "name": "Liiga",
+   "name": "NHL",
    "gruppe": "Eishockey",
-   "spiele": 7
+   "spiele": 18
+  },
+  {
+   "name": "NBA",
+   "gruppe": "Basketball",
+   "spiele": 4
+  },
+  {
+   "name": "AHL",
+   "gruppe": "Eishockey",
+   "spiele": 13
+  },
+  {
+   "name": "Primeira Liga - Portugal",
+   "gruppe": "Fußball",
+   "spiele": 5
   },
   {
    "name": "NCAAF",
    "gruppe": "American Football",
-   "spiele": 6
+   "spiele": 9
   },
   {
-   "name": "A-League",
-   "gruppe": "Fußball",
-   "spiele": 3
-  },
-  {
-   "name": "NBL",
-   "gruppe": "Basketball",
+   "name": "NFL",
+   "gruppe": "American Football",
    "spiele": 1
   },
   {
-   "name": "Big Bash",
+   "name": "PWHL",
+   "gruppe": "Eishockey",
+   "spiele": 1
+  },
+  {
+   "name": "Test Matches",
    "gruppe": "Cricket",
-   "spiele": 3
+   "spiele": 2
+  },
+  {
+   "name": "Premier League",
+   "gruppe": "Fußball",
+   "spiele": 10
+  },
+  {
+   "name": "League 1",
+   "gruppe": "Fußball",
+   "spiele": 12
+  },
+  {
+   "name": "League 2",
+   "gruppe": "Fußball",
+   "spiele": 12
   }
  ],
- "ausgelassen": 8,
+ "ausgelassen": 9,
  "tipps": [],
  "verlauf": [
   {
