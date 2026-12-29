@@ -1,8 +1,8 @@
 {
- "erzeugt": "2026-12-28T18:29:13Z",
- "letzter_scan": "2026-12-28T18:29:13Z",
- "spiele_geprueft": 112,
- "credits": 219,
+ "erzeugt": "2026-12-29T16:11:02Z",
+ "letzter_scan": "2026-12-29T16:11:02Z",
+ "spiele_geprueft": 230,
+ "credits": 203,
  "einstellungen": {
   "bankroll": 500,
   "kelly_anteil": 0.25,
@@ -13,52 +13,72 @@
   {
    "name": "NCAAB",
    "gruppe": "Basketball",
-   "spiele": 15
+   "spiele": 55
   },
   {
-   "name": "WNCAAB",
-   "gruppe": "Basketball",
-   "spiele": 10
+   "name": "Championship",
+   "gruppe": "Fußball",
+   "spiele": 23
+  },
+  {
+   "name": "League 1",
+   "gruppe": "Fußball",
+   "spiele": 21
+  },
+  {
+   "name": "League 2",
+   "gruppe": "Fußball",
+   "spiele": 22
   },
   {
    "name": "NHL",
    "gruppe": "Eishockey",
-   "spiele": 18
+   "spiele": 11
   },
   {
    "name": "NBA",
    "gruppe": "Basketball",
-   "spiele": 4
+   "spiele": 9
+  },
+  {
+   "name": "HockeyAllsvenskan",
+   "gruppe": "Eishockey",
+   "spiele": 7
+  },
+  {
+   "name": "MMA",
+   "gruppe": "MMA",
+   "spiele": 17
+  },
+  {
+   "name": "WNCAAB",
+   "gruppe": "Basketball",
+   "spiele": 7
   },
   {
    "name": "AHL",
    "gruppe": "Eishockey",
-   "spiele": 13
+   "spiele": 15
   },
   {
-   "name": "Primeira Liga - Portugal",
-   "gruppe": "Fußball",
-   "spiele": 5
+   "name": "Basketball Euroleague",
+   "gruppe": "Basketball",
+   "spiele": 10
+  },
+  {
+   "name": "Mestis",
+   "gruppe": "Eishockey",
+   "spiele": 4
+  },
+  {
+   "name": "Liiga",
+   "gruppe": "Eishockey",
+   "spiele": 6
   },
   {
    "name": "NCAAF",
    "gruppe": "American Football",
-   "spiele": 9
-  },
-  {
-   "name": "NFL",
-   "gruppe": "American Football",
-   "spiele": 1
-  },
-  {
-   "name": "PWHL",
-   "gruppe": "Eishockey",
-   "spiele": 1
-  },
-  {
-   "name": "Test Matches",
-   "gruppe": "Cricket",
-   "spiele": 2
+   "spiele": 10
   },
   {
    "name": "Premier League",
@@ -66,17 +86,12 @@
    "spiele": 10
   },
   {
-   "name": "League 1",
+   "name": "Primeira Liga - Portugal",
    "gruppe": "Fußball",
-   "spiele": 12
-  },
-  {
-   "name": "League 2",
-   "gruppe": "Fußball",
-   "spiele": 12
+   "spiele": 3
   }
  ],
- "ausgelassen": 9,
+ "ausgelassen": 8,
  "tipps": [],
  "verlauf": [
   {
