@@ -1,8 +1,8 @@
 {
- "erzeugt": "2026-12-29T16:11:02Z",
- "letzter_scan": "2026-12-29T16:11:02Z",
- "spiele_geprueft": 230,
- "credits": 203,
+ "erzeugt": "2026-12-29T21:43:07Z",
+ "letzter_scan": "2026-12-29T21:43:07Z",
+ "spiele_geprueft": 166,
+ "credits": 188,
  "einstellungen": {
   "bankroll": 500,
   "kelly_anteil": 0.25,
@@ -11,29 +11,69 @@
  },
  "gescannt": [
   {
+   "name": "PWHL",
+   "gruppe": "Eishockey",
+   "spiele": 3
+  },
+  {
+   "name": "A-League",
+   "gruppe": "Fußball",
+   "spiele": 4
+  },
+  {
+   "name": "NBL",
+   "gruppe": "Basketball",
+   "spiele": 4
+  },
+  {
+   "name": "Big Bash",
+   "gruppe": "Cricket",
+   "spiele": 4
+  },
+  {
+   "name": "Test Matches",
+   "gruppe": "Cricket",
+   "spiele": 1
+  },
+  {
+   "name": "Saudi Pro League",
+   "gruppe": "Fußball",
+   "spiele": 6
+  },
+  {
+   "name": "Boxing",
+   "gruppe": "Boxen",
+   "spiele": 1
+  },
+  {
+   "name": "Premiership - Scotland",
+   "gruppe": "Fußball",
+   "spiele": 6
+  },
+  {
+   "name": "SHL",
+   "gruppe": "Eishockey",
+   "spiele": 6
+  },
+  {
    "name": "NCAAB",
    "gruppe": "Basketball",
-   "spiele": 55
+   "spiele": 93
   },
   {
-   "name": "Championship",
+   "name": "Premier League",
    "gruppe": "Fußball",
-   "spiele": 23
+   "spiele": 8
   },
   {
-   "name": "League 1",
-   "gruppe": "Fußball",
-   "spiele": 21
-  },
-  {
-   "name": "League 2",
-   "gruppe": "Fußball",
-   "spiele": 22
-  },
-  {
-   "name": "NHL",
-   "gruppe": "Eishockey",
+   "name": "NCAAF",
+   "gruppe": "American Football",
    "spiele": 11
+  },
+  {
+   "name": "Basketball Euroleague",
+   "gruppe": "Basketball",
+   "spiele": 5
   },
   {
    "name": "NBA",
@@ -41,57 +81,12 @@
    "spiele": 9
   },
   {
-   "name": "HockeyAllsvenskan",
-   "gruppe": "Eishockey",
-   "spiele": 7
-  },
-  {
-   "name": "MMA",
-   "gruppe": "MMA",
-   "spiele": 17
-  },
-  {
    "name": "WNCAAB",
    "gruppe": "Basketball",
-   "spiele": 7
-  },
-  {
-   "name": "AHL",
-   "gruppe": "Eishockey",
-   "spiele": 15
-  },
-  {
-   "name": "Basketball Euroleague",
-   "gruppe": "Basketball",
-   "spiele": 10
-  },
-  {
-   "name": "Mestis",
-   "gruppe": "Eishockey",
-   "spiele": 4
-  },
-  {
-   "name": "Liiga",
-   "gruppe": "Eishockey",
-   "spiele": 6
-  },
-  {
-   "name": "NCAAF",
-   "gruppe": "American Football",
-   "spiele": 10
-  },
-  {
-   "name": "Premier League",
-   "gruppe": "Fußball",
-   "spiele": 10
-  },
-  {
-   "name": "Primeira Liga - Portugal",
-   "gruppe": "Fußball",
-   "spiele": 3
+   "spiele": 5
   }
  ],
- "ausgelassen": 8,
+ "ausgelassen": 7,
  "tipps": [],
  "verlauf": [
   {
