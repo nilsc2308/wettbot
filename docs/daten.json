@@ -1,8 +1,8 @@
 {
- "erzeugt": "2026-12-30T15:48:31Z",
- "letzter_scan": "2026-12-30T15:48:31Z",
- "spiele_geprueft": 186,
- "credits": 167,
+ "erzeugt": "2026-12-30T21:01:49Z",
+ "letzter_scan": "2026-12-30T21:01:49Z",
+ "spiele_geprueft": 194,
+ "credits": 150,
  "einstellungen": {
   "bankroll": 500,
   "kelly_anteil": 0.25,
@@ -11,14 +11,29 @@
  },
  "gescannt": [
   {
+   "name": "Big Bash",
+   "gruppe": "Cricket",
+   "spiele": 4
+  },
+  {
+   "name": "Boxing",
+   "gruppe": "Boxen",
+   "spiele": 1
+  },
+  {
+   "name": "Saudi Pro League",
+   "gruppe": "Fußball",
+   "spiele": 9
+  },
+  {
    "name": "NCAAB",
    "gruppe": "Basketball",
-   "spiele": 43
+   "spiele": 67
   },
   {
    "name": "WNCAAB",
    "gruppe": "Basketball",
-   "spiele": 11
+   "spiele": 12
   },
   {
    "name": "AHL",
@@ -28,17 +43,7 @@
   {
    "name": "Premier League",
    "gruppe": "Fußball",
-   "spiele": 14
-  },
-  {
-   "name": "Premiership - Scotland",
-   "gruppe": "Fußball",
-   "spiele": 10
-  },
-  {
-   "name": "SHL",
-   "gruppe": "Eishockey",
-   "spiele": 6
+   "spiele": 8
   },
   {
    "name": "NBA",
@@ -46,24 +51,14 @@
    "spiele": 6
   },
   {
-   "name": "Liiga",
-   "gruppe": "Eishockey",
-   "spiele": 6
-  },
-  {
    "name": "NHL",
    "gruppe": "Eishockey",
-   "spiele": 5
+   "spiele": 13
   },
   {
-   "name": "Basketball Euroleague",
-   "gruppe": "Basketball",
-   "spiele": 5
-  },
-  {
-   "name": "Mestis",
-   "gruppe": "Eishockey",
-   "spiele": 4
+   "name": "Championship",
+   "gruppe": "Fußball",
+   "spiele": 12
   },
   {
    "name": "NCAAF",
@@ -71,13 +66,8 @@
    "spiele": 10
   },
   {
-   "name": "HockeyAllsvenskan",
-   "gruppe": "Eishockey",
-   "spiele": 1
-  },
-  {
-   "name": "Primeira Liga - Portugal",
-   "gruppe": "Fußball",
+   "name": "NFL",
+   "gruppe": "American Football",
    "spiele": 1
   },
   {
@@ -86,14 +76,9 @@
    "spiele": 3
   },
   {
-   "name": "NFL",
-   "gruppe": "American Football",
-   "spiele": 1
-  },
-  {
-   "name": "Championship",
+   "name": "A-League",
    "gruppe": "Fußball",
-   "spiele": 12
+   "spiele": 5
   },
   {
    "name": "League 1",
@@ -106,17 +91,12 @@
    "spiele": 12
   },
   {
-   "name": "A-League",
-   "gruppe": "Fußball",
-   "spiele": 5
-  },
-  {
    "name": "NBL",
    "gruppe": "Basketball",
    "spiele": 3
   }
  ],
- "ausgelassen": 3,
+ "ausgelassen": 0,
  "tipps": [],
  "verlauf": [
   {
