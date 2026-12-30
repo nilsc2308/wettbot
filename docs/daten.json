@@ -1,8 +1,8 @@
 {
- "erzeugt": "2026-12-29T21:43:07Z",
- "letzter_scan": "2026-12-29T21:43:07Z",
- "spiele_geprueft": 166,
- "credits": 188,
+ "erzeugt": "2026-12-30T15:48:31Z",
+ "letzter_scan": "2026-12-30T15:48:31Z",
+ "spiele_geprueft": 186,
+ "credits": 167,
  "einstellungen": {
   "bankroll": 500,
   "kelly_anteil": 0.25,
@@ -11,44 +11,29 @@
  },
  "gescannt": [
   {
-   "name": "PWHL",
-   "gruppe": "Eishockey",
-   "spiele": 3
-  },
-  {
-   "name": "A-League",
-   "gruppe": "Fußball",
-   "spiele": 4
-  },
-  {
-   "name": "NBL",
+   "name": "NCAAB",
    "gruppe": "Basketball",
-   "spiele": 4
+   "spiele": 43
   },
   {
-   "name": "Big Bash",
-   "gruppe": "Cricket",
-   "spiele": 4
+   "name": "WNCAAB",
+   "gruppe": "Basketball",
+   "spiele": 11
   },
   {
-   "name": "Test Matches",
-   "gruppe": "Cricket",
-   "spiele": 1
+   "name": "AHL",
+   "gruppe": "Eishockey",
+   "spiele": 16
   },
   {
-   "name": "Saudi Pro League",
+   "name": "Premier League",
    "gruppe": "Fußball",
-   "spiele": 6
-  },
-  {
-   "name": "Boxing",
-   "gruppe": "Boxen",
-   "spiele": 1
+   "spiele": 14
   },
   {
    "name": "Premiership - Scotland",
    "gruppe": "Fußball",
-   "spiele": 6
+   "spiele": 10
   },
   {
    "name": "SHL",
@@ -56,19 +41,19 @@
    "spiele": 6
   },
   {
-   "name": "NCAAB",
+   "name": "NBA",
    "gruppe": "Basketball",
-   "spiele": 93
+   "spiele": 6
   },
   {
-   "name": "Premier League",
-   "gruppe": "Fußball",
-   "spiele": 8
+   "name": "Liiga",
+   "gruppe": "Eishockey",
+   "spiele": 6
   },
   {
-   "name": "NCAAF",
-   "gruppe": "American Football",
-   "spiele": 11
+   "name": "NHL",
+   "gruppe": "Eishockey",
+   "spiele": 5
   },
   {
    "name": "Basketball Euroleague",
@@ -76,17 +61,62 @@
    "spiele": 5
   },
   {
-   "name": "NBA",
-   "gruppe": "Basketball",
-   "spiele": 9
+   "name": "Mestis",
+   "gruppe": "Eishockey",
+   "spiele": 4
   },
   {
-   "name": "WNCAAB",
-   "gruppe": "Basketball",
+   "name": "NCAAF",
+   "gruppe": "American Football",
+   "spiele": 10
+  },
+  {
+   "name": "HockeyAllsvenskan",
+   "gruppe": "Eishockey",
+   "spiele": 1
+  },
+  {
+   "name": "Primeira Liga - Portugal",
+   "gruppe": "Fußball",
+   "spiele": 1
+  },
+  {
+   "name": "PWHL",
+   "gruppe": "Eishockey",
+   "spiele": 3
+  },
+  {
+   "name": "NFL",
+   "gruppe": "American Football",
+   "spiele": 1
+  },
+  {
+   "name": "Championship",
+   "gruppe": "Fußball",
+   "spiele": 12
+  },
+  {
+   "name": "League 1",
+   "gruppe": "Fußball",
+   "spiele": 12
+  },
+  {
+   "name": "League 2",
+   "gruppe": "Fußball",
+   "spiele": 12
+  },
+  {
+   "name": "A-League",
+   "gruppe": "Fußball",
    "spiele": 5
+  },
+  {
+   "name": "NBL",
+   "gruppe": "Basketball",
+   "spiele": 3
   }
  ],
- "ausgelassen": 7,
+ "ausgelassen": 3,
  "tipps": [],
  "verlauf": [
   {
