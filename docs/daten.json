@@ -1,8 +1,8 @@
 {
- "erzeugt": "2026-12-30T21:01:49Z",
- "letzter_scan": "2026-12-30T21:01:49Z",
- "spiele_geprueft": 194,
- "credits": 150,
+ "erzeugt": "2026-12-31T15:56:43Z",
+ "letzter_scan": "2026-12-31T15:56:43Z",
+ "spiele_geprueft": 210,
+ "credits": 128,
  "einstellungen": {
   "bankroll": 500,
   "kelly_anteil": 0.25,
@@ -11,69 +11,94 @@
  },
  "gescannt": [
   {
-   "name": "Big Bash",
-   "gruppe": "Cricket",
-   "spiele": 4
-  },
-  {
-   "name": "Boxing",
-   "gruppe": "Boxen",
-   "spiele": 1
-  },
-  {
-   "name": "Saudi Pro League",
-   "gruppe": "Fußball",
-   "spiele": 9
-  },
-  {
    "name": "NCAAB",
    "gruppe": "Basketball",
-   "spiele": 67
+   "spiele": 42
   },
   {
    "name": "WNCAAB",
    "gruppe": "Basketball",
-   "spiele": 12
-  },
-  {
-   "name": "AHL",
-   "gruppe": "Eishockey",
-   "spiele": 16
-  },
-  {
-   "name": "Premier League",
-   "gruppe": "Fußball",
-   "spiele": 8
+   "spiele": 19
   },
   {
    "name": "NBA",
    "gruppe": "Basketball",
-   "spiele": 6
+   "spiele": 9
   },
   {
    "name": "NHL",
    "gruppe": "Eishockey",
-   "spiele": 13
+   "spiele": 8
+  },
+  {
+   "name": "AHL",
+   "gruppe": "Eishockey",
+   "spiele": 14
+  },
+  {
+   "name": "NCAAF",
+   "gruppe": "American Football",
+   "spiele": 11
+  },
+  {
+   "name": "PWHL",
+   "gruppe": "Eishockey",
+   "spiele": 2
+  },
+  {
+   "name": "Saudi Pro League",
+   "gruppe": "Fußball",
+   "spiele": 7
+  },
+  {
+   "name": "NFL",
+   "gruppe": "American Football",
+   "spiele": 3
+  },
+  {
+   "name": "La Liga",
+   "gruppe": "Fußball",
+   "spiele": 6
+  },
+  {
+   "name": "Serie A",
+   "gruppe": "Fußball",
+   "spiele": 8
+  },
+  {
+   "name": "La Liga 2 - Spain",
+   "gruppe": "Fußball",
+   "spiele": 6
+  },
+  {
+   "name": "Premiership - Scotland",
+   "gruppe": "Fußball",
+   "spiele": 6
+  },
+  {
+   "name": "Liiga",
+   "gruppe": "Eishockey",
+   "spiele": 8
+  },
+  {
+   "name": "SHL",
+   "gruppe": "Eishockey",
+   "spiele": 7
+  },
+  {
+   "name": "Big Bash",
+   "gruppe": "Cricket",
+   "spiele": 3
+  },
+  {
+   "name": "Premier League",
+   "gruppe": "Fußball",
+   "spiele": 9
   },
   {
    "name": "Championship",
    "gruppe": "Fußball",
    "spiele": 12
-  },
-  {
-   "name": "NCAAF",
-   "gruppe": "American Football",
-   "spiele": 10
-  },
-  {
-   "name": "NFL",
-   "gruppe": "American Football",
-   "spiele": 1
-  },
-  {
-   "name": "PWHL",
-   "gruppe": "Eishockey",
-   "spiele": 3
   },
   {
    "name": "A-League",
@@ -93,7 +118,7 @@
   {
    "name": "NBL",
    "gruppe": "Basketball",
-   "spiele": 3
+   "spiele": 1
   }
  ],
  "ausgelassen": 0,
